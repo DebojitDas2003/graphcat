@@ -606,7 +606,7 @@
         tracks.forEach((tr) => {
           const b = document.createElement("button");
           b.className = "tab-btn" + (tr.part === current.part ? " active" : "");
-          b.textContent = tr.label + (tr.part === 4 ? " · New" : "");
+          b.textContent = tr.label + (tr.part === tracks[0].part ? " · New" : "");
           b.addEventListener("click", () => {
             current = tr;
             const url = new URL(window.location.href);
